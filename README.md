@@ -49,5 +49,5 @@ OWASP Top 10 hardening on the frontend, 125 unit tests with Vitest, Playwright E
 ### 📊 GitHub stats
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Reyes2915&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Reyes2915&layout=compact&theme=tokyonight&hide_border=true&hide=html,css,scss" alt="Most used languages" height="165" />
 </p>
